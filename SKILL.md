@@ -5,8 +5,6 @@ description: "剪辑风格打磨：从99x11维度矩阵组合新剪辑风格、�
 
 ## 做什么前先读哪个飞书文件
 
-- 先读：[线档案 · 全球口播剪辑软件](https://fresophy.feishu.cn/docx/LzZ2d4f2soZGQexZk1KcxMWHnkc)
-- 风格库登记：[口播风格库](https://fresophy.feishu.cn/base/NVXAbyQWraIkGJsIk8ec4287nEb)
 - 沉淀到哪：说明书与样片进风格库，经验回写线档案；没回写不算完工。
 
 # 剪辑风格打磨（koubo-style-forge）

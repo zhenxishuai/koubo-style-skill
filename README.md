@@ -23,7 +23,6 @@ AI 直接拿去用，不用在网站学。两种用法：装 Skill 本地用，�
 - `templates/style-manual.md` 11维度说明书模板
 - `references/cases.md` 标杆与反例
 - `examples/` 示例故事稿与调用
-- 矩阵：99×11 全拆（7330条规则）飞书表「99x11全拆矩阵」https://fresophy.feishu.cn/base/LC1SbmaIJaJbgbsNXqOcWYBbnBc ，本地文件 dimension-matrix-full-99x11.json（1.4MB，未入仓防臃肿，需要时索取）
 
 ## 示例调用（curl）
 ```bash
